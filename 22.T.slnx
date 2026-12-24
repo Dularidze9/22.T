@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Task4/Task04.csproj" />
+  <Project Path="Task5/Task05.csproj" />
+  <Project Path="Task9.SqlConnections/Task09.SqlConnections.csproj" />
+</Solution>
