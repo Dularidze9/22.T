@@ -14,7 +14,7 @@ namespace Task16.Threads
             _stock = stock;
         }
 
-        public bool TryReverse(string dish, int quantity)
+        public bool TryReserve(string dish, int quantity)
         {
             lock (_gate)
             {
@@ -34,3 +34,5 @@ namespace Task16.Threads
         }
     }
 }
+
+
