@@ -25,6 +25,14 @@ namespace Task16.Threads
             }
         }
 
+        public void AddRejected()
+        {
+            lock (_gate)
+            {
+                Rejected++;
+            }
+        }
+
     }
 }
 
